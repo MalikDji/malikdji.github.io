@@ -33,10 +33,10 @@ Inspiration : https://justkonrad.github.io/ — fond sombre, accents cyan, prés
 ## Projet de fin d’études
 L’étude de cas figure dans la section Projets, avec le détail de la démarche et les validations décrites dans le mémoire. Les compétences RDS, FSLogix et supervision ont été ajoutées à partir de ce document. Les résultats de performance ne sont pas quantifiés faute de mesures dans la source.
 
-Le fichier `assets/memoire-malik-djilali.pdf` est une copie inchangée du mémoire fourni. Les boutons permettent de le consulter et de le télécharger depuis la prévisualisation locale. Ce fichier contient des noms de serveurs, des comptes internes, des chemins réseau et des captures de l’infrastructure de l’entreprise. Avant publication publique, vérifier l’autorisation de diffusion et remplacer ce fichier par une version anonymisée si nécessaire. La synthèse HTML omet ces identifiants internes.
+Seule l’étude de cas anonymisée est publiée. Le mémoire original n’est pas distribué avec le portfolio.
 
 ## Présentation pour les recruteurs
-Présentation lisible sur fond bleu nuit, texte clair, accueil synthétique et un seul bouton principal pour le CV. Ordre de lecture : profil, expériences, compétences, projet, formations, contact. Les détails techniques des compétences et du mémoire se déplient à la demande. Le schéma et les boutons redondants ont été retirés. Les liens LinkedIn et les documents PDF sont conservés.
+Présentation lisible sur fond bleu nuit, texte clair, accueil synthétique et un seul bouton principal pour le CV. Ordre de lecture : profil, expériences, compétences, projet, formations, contact. Les détails techniques des compétences et du mémoire se déplient à la demande. Le schéma et les boutons redondants ont été retirés. Le lien LinkedIn et le CV PDF sont conservés.
 
 ## Identité informatique
 Navigation bleu nuit, repères typographiques monospace et pictogrammes pour les quatre domaines de compétences. La présentation structurée pour les recruteurs, le bouton unique du CV et les détails dépliables sont conservés. Aucun schéma réseau ni information de supervision fictive n’est affiché.

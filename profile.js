@@ -9,7 +9,7 @@ window.PORTFOLIO = {
   "about": [
     "Je suis Malik Djilali, administrateur systèmes et réseaux junior, formé à IRIS Paris et titulaire d’un Bachelor en administration d’infrastructure sécurisée. Mon parcours en alternance m’a conduit chez Magnum puis Dushow, deux entreprises du groupe Novelty.",
     "J’interviens sur l’environnement de travail des utilisateurs : postes informatiques, Microsoft 365, comptes et droits d’accès, réseau et téléphonie IP. Je souhaite mettre cette expérience au service d’une équipe IT tout en continuant à développer mes compétences.",
-    "Mon projet de fin d’études porte sur la modernisation d’un environnement de bureaux distants : déploiement RDS, migration des profils FSLogix et renforcement de la sécurité. Il m’a permis d’articuler administration système, continuité de service et supervision au sein de la DSI de Magnum."
+    "Mon projet de fin d’études porte sur la modernisation d’un environnement de bureaux distants : déploiement RDS, migration des profils FSLogix et renforcement de la sécurité. Il m’a permis d’articuler administration système, continuité de service et supervision au sein d’une DSI."
   ],
   "email": "Malik.djilali.1@gmail.com",
   "github": "",
@@ -99,7 +99,7 @@ window.PORTFOLIO = {
     },
     {
       "title": "Bureaux distants RDS",
-      "description": "Mise en œuvre dans mon projet de fin d’études : installation du rôle RDS, intégration au domaine Active Directory et activation de l’authentification NLA.",
+      "description": "Mise en œuvre dans mon projet de fin d’études : installation du rôle RDS, intégration au domaine et sécurisation des connexions.",
       "tags": [
         "Windows Server",
         "RDS",
@@ -118,7 +118,7 @@ window.PORTFOLIO = {
     },
     {
       "title": "Supervision et audit",
-      "description": "Dans le cadre du mémoire : déploiement de Wazuh sur Ubuntu, test de détection d’échecs d’authentification, supervision avec WhatsUp Gold et audit Active Directory avec PingCastle.",
+      "description": "Dans le cadre du projet de fin d’études : intégration à la supervision, validation d’alertes et revue des droits Active Directory.",
       "tags": [
         "Wazuh",
         "WhatsUp Gold",
@@ -130,7 +130,7 @@ window.PORTFOLIO = {
     {
       "title": "Modernisation des bureaux distants",
       "status": "Projet de fin d’études · 2025",
-      "description": "Refonte de l’infrastructure RDP/RDS chez Magnum : centralisation des profils FSLogix, migration des données utilisateurs, sécurisation et supervision. Un projet mené en alternance au sein de la DSI.",
+      "description": "Modernisation d’un environnement de bureaux distants RDS : centralisation des profils FSLogix, migration des données utilisateurs, sécurisation et supervision. Un projet mené en alternance au sein de la DSI.",
       "tags": [
         "Windows Server",
         "RDS",
