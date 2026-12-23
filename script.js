@@ -34,7 +34,7 @@
   const linkedinURL = safeURL(profile.linkedin);
   linkedinHero.hidden = !linkedinURL;
   if (linkedinURL) linkedinHero.href = linkedinURL;
-  document.title = `${profile.name} — ${profile.role}`;
+  document.title = `${profile.name} — Recherche d’alternance informatique | Février 2027`;
   document.querySelector('meta[name="description"]').content = `${profile.name} — ${profile.intro}`;
   document.getElementById("year").textContent = new Date().getFullYear();
   document.getElementById("experience-list").replaceChildren(...profile.experience.map(item => {
@@ -56,7 +56,7 @@
     const content = element("div", "education-content");
     const header = element("div", "education-card-heading");
     header.append(element("p", "education-school", item.issuer));
-    if (index === 0) header.append(element("span", "education-badge", "Dernier diplôme"));
+    if (item.badge) header.append(element("span", "education-badge", item.badge));
     content.append(header, element("h3", "education-name", item.name), element("p", "education-detail", item.detail));
     row.append(date, content);
     return row;

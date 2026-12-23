@@ -10,7 +10,7 @@ Le fichier `profile.js` regroupe les textes, les expériences, les compétences,
 
 Le contenu professionnel a été repris du CV fourni. La période chez Dushow est affichée « Juin 2025 – fin 2025 », selon la précision fournie par Malik. Le projet de fin d’études RDS/FSLogix est présenté à partir du mémoire fourni. Aucune certification supplémentaire n’a été inventée. Le niveau C1 en anglais est celui déclaré dans le CV.
 
-Les coordonnées affichées sont l’adresse e-mail et le profil LinkedIn fourni. Le CV joint est inclus sans modification dans `assets/cv-malik-djilali.pdf` et téléchargeable depuis l’accueil. Les postes recherchés et la disponibilité immédiate ont été précisés par Malik.
+Les coordonnées affichées sont l’adresse e-mail et le profil LinkedIn fourni. Le CV déjà public est conservé dans `cv-malik-djilali.pdf` et téléchargeable depuis l’accueil. Le portfolio présente la recherche d’alternance informatique pour la rentrée de février 2027, avec une admission en cycle bac+5 à EPITECH Paris (inscription définitive non affirmée).
 
 ## Publication sur GitHub Pages
 1. Depuis le compte GitHub `MalikDji`, créez un dépôt public nommé `malikdji.github.io`.
@@ -44,4 +44,4 @@ Navigation bleu nuit, repères typographiques monospace et pictogrammes pour les
 ## Thème sombre
 Fond bleu nuit, surfaces légèrement contrastées, accents cyan et texte clair. La hiérarchie du contenu reste inchangée : un seul bouton principal, aucun schéma, détails techniques dépliables. Une feuille d’impression claire est conservée.
 
-La section Formations présente les diplômes en chronologie, avec des dates distinctes et une mise en valeur du diplôme le plus récent. Les intitulés et les dates sont conservés.
+La section Formations distingue la formation à venir et le dernier diplôme obtenu, sans les confondre. Les intitulés et les dates sont conservés.

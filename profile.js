@@ -1,20 +1,18 @@
-// Contenu du portfolio, rédigé à partir du CV fourni.
-// Dushow : fin 2025 confirmée par Malik.
-// Les liens vides sont masqués. Ajouter uniquement des réalisations et qualifications réelles.
+// Contenu du portfolio : parcours, projet d’alternance et expériences vérifiées.
 window.PORTFOLIO = {
   "name": "Malik Djilali",
-  "role": "Administrateur systèmes et réseaux junior",
-  "availability": "Disponible immédiatement",
-  "intro": "Trois ans d’expérience en alternance chez Magnum et Dushow, au sein du groupe Novelty. Administration Windows, gestion des comptes et accompagnement des utilisateurs.",
+  "role": "Systèmes, réseaux & cybersécurité",
+  "availability": "Recherche d’alternance · Février 2027",
+  "intro": "Titulaire d’un Bachelor en infrastructures sécurisées, j’ai trois ans d’expérience en alternance chez Magnum et Dushow (Groupe Novelty). Admis en cycle bac+5 à EPITECH Paris, je recherche une alternance en informatique dès février 2027.",
   "about": [
-    "Je suis Malik Djilali, administrateur systèmes et réseaux junior, formé à IRIS Paris et titulaire d’un Bachelor en administration d’infrastructure sécurisée. Mon parcours en alternance m’a conduit chez Magnum puis Dushow, deux entreprises du groupe Novelty.",
-    "J’interviens sur l’environnement de travail des utilisateurs : postes informatiques, Microsoft 365, comptes et droits d’accès, réseau et téléphonie IP. Je souhaite mettre cette expérience au service d’une équipe IT tout en continuant à développer mes compétences.",
+    "Titulaire d’un Bachelor en administration d’infrastructures sécurisées et fort de trois ans d’expérience au sein du Groupe Novelty, je souhaite poursuivre mon parcours en cycle bac+5 à EPITECH Paris.",
+    "Je recherche une alternance en systèmes, réseaux, infrastructure cloud ou cybersécurité, avec des missions concrètes d’administration, d’exploitation et de sécurisation des systèmes d’information.",
     "Mon projet de fin d’études porte sur la modernisation d’un environnement de bureaux distants : déploiement RDS, migration des profils FSLogix et renforcement de la sécurité. Il m’a permis d’articuler administration système, continuité de service et supervision au sein d’une DSI."
   ],
   "email": "Malik.djilali.1@gmail.com",
   "github": "",
   "linkedin": "https://www.linkedin.com/in/malik-djilali-61b490204/",
-  "resume": "./assets/cv-malik-djilali.pdf",
+  "resume": "./cv-malik-djilali.pdf",
   "experience": [
     {
       "type": "Alternance",
@@ -155,10 +153,18 @@ window.PORTFOLIO = {
   ],
   "education": [
     {
+      "name": "Cycle MSc / MBA informatique (bac+5)",
+      "issuer": "EPITECH · Paris",
+      "year": "Rentrée février 2027",
+      "detail": "Admission confirmée ; parcours visé en systèmes, réseaux, cloud ou cybersécurité. Recherche d’un contrat d’apprentissage.",
+      "badge": "Formation à venir"
+    },
+    {
       "name": "Bachelor — Administrateur d’infrastructure sécurisée",
       "issuer": "IRIS · Paris XVII",
       "year": "2024 – 2025",
-      "detail": "Titre RNCP37680 · Niveau 6"
+      "detail": "Titre RNCP37680 · Niveau 6",
+      "badge": "Dernier diplôme obtenu"
     },
     {
       "name": "BTS Services informatiques aux organisations",
@@ -174,5 +180,5 @@ window.PORTFOLIO = {
     }
   ],
   "certifications": [],
-  "targetRoles": "Administrateur systèmes et réseaux · Technicien systèmes et réseaux"
+  "targetRoles": "Ingénieur systèmes et réseaux · Administrateur systèmes et réseaux · Technicien informatique · Infrastructure cloud · Cybersécurité"
 };
